@@ -44,6 +44,10 @@ nav p {
     font-weight: 700;
 }
 
+li {
+    list-style-type: none;
+}
+
 /* --------------- 3.2 Links ------------------------- */
 
 a,
