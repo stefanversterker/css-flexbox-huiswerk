@@ -1,0 +1,96 @@
+li {
+    list-style-type: none;
+}
+
+.navbar-one-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar-two-list {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.navbar-three {
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar-three-logo {
+
+}
+
+.navbar-three-brand-name {
+    flex-grow: 2;
+}
+
+.navbar-three-list {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.navbar-three-brand {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.navbar-four {
+    /*border: 1px solid red;*/
+    display: flex;
+    align-items: center;
+}
+
+.navbar-four-list {
+    /*border: 1px solid green;*/
+    display: flex;
+    justify-content: flex-start;
+    flex-shrink: 0;
+}
+
+.navbar-four-brand {
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+    flex-basis: 250px;
+    flex-shrink: 0;
+}
+
+.navbar-four-buttons {
+    /*border: 1px solid blue;*/
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    flex-basis: 950px;
+    flex-shrink: 1;
+    align-items: center;
+}
+
+.navbar-five {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar-five-list {
+    display: flex;
+    justify-content: flex-start;
+    flex-shrink: 0;
+}
+
+.navbar-five-brand {
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+    flex-basis: 250px;
+    flex-shrink: 0;
+}
+
+.navbar-five-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    flex-shrink: 1;
+    align-items: center;
+}
